@@ -1,0 +1,28 @@
+1. BEGINNER AI CALCULATOR AGENT
+
+https://github.com/bushrashoukat572-star/BEGINNER-AI-CALCULATOR-AGENT.git
+https://youtu.be/StcbW2xvIwU
+
+2. BEGINNER  TOOL CALLING AI AGENT
+
+https://github.com/bushrashoukat572-star/BEGINNER-TOOL-CALLING-AI-AGENT-INTERNSHIP-.git
+https://youtu.be/23V0mpPOfas
+
+3.INTERMADIATE MULTI TOOL AGENT
+
+https://github.com/bushrashoukat572-star/INTERMADIATE-MULTI-TOOL-AGENT.git
+https://youtu.be/DB61X7dFeRo
+
+4.INTERMADIATE RAG ASSISTANT
+
+https://github.com/bushrashoukat572-star/INTERMADIATE-RAG-ASSISTANT.git
+
+5.ADVANCED AUTONOUMOUS BUSSINESS AGENT
+
+https://youtu.be/OgMUXJOMfXw
+https://github.com/bushrashoukat572-star/ADVANCED-AUTONOUMOUS-BUSSINESS-AGENT.git
+
+6.ADVANCED MULTI AGENT SYSTEM
+
+https://youtu.be/MLixjgTIv4s
+https://github.com/bushrashoukat572-star/ADVANCED-MULTI-AGENT-SYSTEM.git
